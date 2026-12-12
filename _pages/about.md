@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Researcher &amp; Technical Manager at <a href='https://www.frontier-innovations.com/'>Frontier Innovations</a> · PhD candidate, University of Patras
+subtitle: Horizon Europe &amp; Erasmus+ proposals · HCI research · PhD candidate, University of Patras
 
 profile:
   align: right
@@ -12,10 +12,10 @@ profile:
     <p>From a conference presentation in Berlin, 09/2026</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # social icons are shown at the top of the text instead (see below)
 
 announcements:
-  enabled: true
+  enabled: false # news stays on /news/, off the homepage
   scrollable: false
   limit: 5
 
@@ -23,12 +23,14 @@ latest_posts:
   enabled: false
 ---
 
-I work at the intersection of human–computer interaction and applied machine learning. I started out in physics, and that still shapes how I think about behaviour — I treat eye movements, gaze, and blinks as measurable signals you can model and learn from.
+<div class="social" style="text-align: left; margin-bottom: 1.25rem;">
+  <div class="contact-icons" style="font-size: 1.75rem; word-spacing: 0.35rem;">{% social_links %}</div>
+</div>
 
-At [Frontier Innovations](https://www.frontier-innovations.com/) and through my PhD at the University of Patras, I design and evaluate adaptive systems that draw on multimodal data — eye-tracking, EEG, and behavioural signals — to understand cognitive load, attention, and engagement. My published work ranges from physics-informed neural networks for gaze prediction to telling voluntary blinks apart from involuntary ones, alongside AI-assisted tools that help educators build their own courses.
+I write EU research proposals, mostly for Horizon Europe and Erasmus+. That means turning an idea into a plan that holds together: the work packages, the impact, the technical sections and the timeline that connects them.
 
-I'm comfortable across the whole arc of a project: experimental design, data collection, modelling in Python and PyTorch, and the UX evaluation that tells you whether any of it actually helped. Alongside the research, I coordinate EU-funded (Horizon) projects and mentor master's students through study design, analysis, and publication.
+I come to this from research. I trained as a physicist and I'm finishing a PhD in human–computer interaction at the University of Patras, on what eye movements and blinks reveal about attention and cognitive load. At [Frontier Innovations](https://www.frontier-innovations.com/) I work inside [EU-funded projects]({{ '/projects/' | relative_url }}), on user evaluations and dashboards, so I write plans knowing what it takes to deliver them. I'm also registered as a Horizon Europe expert evaluator.
 
-Much of that project work is applied. I've designed operator dashboards for disruption-resilient transport in Athens and Venice ([SCUDO]({{ '/projects/scudo/' | relative_url }})), run the user evaluation for a battery passport and diagnostics app ([BatteReverse]({{ '/projects/battereverse/' | relative_url }})), and written the proposals that get projects like these funded. I've also been on both sides of a hackathon: my team [tinyTerrain]({{ '/projects/tiny-terrain/' | relative_url }}) was one of five awarded at the 2023 Social Hackathon's Social Innovation Lab, and I now mentor teams at civic hackathons such as Apps4Athens.
+What I'm good at is seeing a project as a whole: noticing what's missing, checking that the pieces fit, and finding a simpler way to the same goal. I also learn new fields quickly, which helps when every call is about something different.
 
-If you're working on gaze, cognitive load, or human-centred AI, building something for a city or a public service, or putting together an EU consortium — or just want to talk shop — feel free to get in touch!
+If you're preparing a proposal or building a consortium, or you're looking for a research partner in eye-tracking or human-centred AI, feel free to get in touch.
